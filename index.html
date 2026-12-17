@@ -1,19 +1,185 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f5f2e9"><meta name="description" content="Yu Jin Jeong builds AI products that make complex things feel simple. Berkeley Haas MBA, previously at Snowflake and KT."><title>Yu Jin Jeong · Yu Jin's Little World</title><link rel="canonical" href="https://jngyoo.github.io/"><link rel="icon" href="favicon.svg" type="image/svg+xml"><meta property="og:type" content="website"><meta property="og:url" content="https://jngyoo.github.io/"><meta property="og:title" content="Yu Jin Jeong · I build AI products"><meta property="og:description" content="Yu Jin Jeong builds AI products that make complex things feel simple. Berkeley Haas MBA, previously at Snowflake and KT."><meta property="og:image" content="https://jngyoo.github.io/images/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="world.css"></head><body>
-<div id="door-intro" class="door-intro" role="dialog" aria-modal="true" aria-labelledby="door-title"><button class="door-skip" id="door-skip" type="button">Skip →</button><div class="door-stage">
-<h2 id="door-title">Knock, knock.</h2>
-<div class="facade"><div class="nameplate" aria-hidden="true">Yu Jin</div><div class="door-bubble" id="door-bubble" aria-live="polite"></div>
-<div class="doorway"><button class="door-leaf" id="door-leaf" type="button" aria-label="Knock on the door"><span class="door-window"></span><span class="door-panel p1"></span><span class="door-panel p2"></span><span class="door-knob"></span></button></div>
-<svg class="door-mailbox" viewBox="0 0 60 110" aria-hidden="true"><rect x="26" y="50" width="8" height="60" fill="#b39a78"/><rect x="6" y="18" width="48" height="34" rx="8" fill="#8ba180"/><rect x="6" y="18" width="48" height="9" rx="4.5" fill="#a4b59a"/><rect x="18" y="33" width="24" height="5" rx="2.5" fill="#5f7458"/><path d="M54 30H60V16H54" fill="#c8553d"/></svg>
-<svg class="door-plant" viewBox="-36 -112 82 128" aria-hidden="true"><path d="M-18-24H18L13 3Q0 15-13 3Z" fill="#c79878"/><ellipse cy="-24" rx="18" ry="7" fill="#e3b99a"/><ellipse cy="-25" rx="13" ry="4" fill="#7f6955"/><g class="leaf"><path d="M0-23V-77M0-40L-22-63M1-47L25-80" fill="none" stroke="#627e55" stroke-width="3"/><ellipse cx="-15" cy="-58" rx="12" ry="23" fill="#8b9c6f" transform="rotate(-40 -15 -58)"/><ellipse cx="14" cy="-76" rx="13" ry="25" fill="#a2ae7e" transform="rotate(36 14 -76)"/><ellipse cx="-3" cy="-86" rx="12" ry="22" fill="#718c65"/><ellipse cx="19" cy="-47" rx="10" ry="22" fill="#90a777" transform="rotate(60 19 -47)"/></g></svg>
-<div class="door-mat" aria-hidden="true">HELLO</div></div>
-<div class="door-entry"><p class="door-hint" id="door-hint">Tap the door to knock.</p><form class="door-form" id="door-form" hidden><label class="sr-only" for="door-name">Your name (optional)</label><input id="door-name" name="name" type="text" autocomplete="given-name" maxlength="24" placeholder="Your name (optional)"><button type="submit">Come in →</button><p class="door-note">Leave a name and Yu Jin will know you stopped by.</p></form></div>
-</div></div>
-<header><a class="brand" href="#" aria-label="Yu Jin's Little World home"><span class="brand-icon">✳</span> Yu Jin's Little World</a><nav aria-label="Quick navigation"><button data-open="projects">Projects</button><button data-open="about">About</button><a class="nav-link" href="resume.pdf" target="_blank" rel="noopener" aria-label="Resume (PDF), opens in a new tab">Resume</a><button data-open="contact">Contact</button></nav></header>
-<main><div class="intro"><h1>Hi, I’m Yu Jin.<br><em>I build AI products that make complex things feel simple.</em></h1><p class="intro-facts">Berkeley Haas MBA <span aria-hidden="true">·</span> Previously at Snowflake &amp; KT</p><a class="view-link" id="view-link" href="#list">Skim everything on one page →</a></div>
-<div class="world-wrap"><svg id="world" viewBox="0 0 1200 850" role="group" aria-label="Interactive miniature room. Explore the labeled objects."><defs><filter id="shadow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="16"/></filter><pattern id="paper" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="2" cy="3" r=".5" fill="#fff" opacity=".2"/></pattern></defs><g id="scene"></g><g id="scene-chair"></g><g id="scene-front"></g><g id="avatar" aria-hidden="true"></g><g id="hotspots"></g></svg><div id="proj-menu" class="proj-menu" hidden></div></div>
-<div id="list-view" class="list-view" hidden aria-label="Everything in the room, as a list"></div>
-</main><footer><span>© 2026 YU JIN JEONG</span><button data-open="about">About ↗</button><span>Made with curiosity <span class="heart">♡</span></span></footer>
-<dialog id="panel" aria-labelledby="panel-title"><button id="close" aria-label="Close panel">×</button><div id="panel-content"></div></dialog><div id="toast" role="status" aria-live="polite"></div>
-<button id="music" class="music-toggle" type="button" aria-pressed="true" aria-label="Turn music off"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/><path class="slash" d="M3 3l18 18"/></svg></button>
-<script src="world.js"></script>
-<script data-goatcounter="https://jngyoo.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yu Jin Jeong · Product Manager</title>
+<meta name="description" content="Product Manager and UC Berkeley Haas MBA ’27, previously at Snowflake and KT. I’m curious about how people work, where they get stuck, and what I can build to help.">
+<meta name="theme-color" content="#ffffff">
+<link rel="canonical" href="https://jngyoo.github.io/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jngyoo.github.io/">
+<meta property="og:title" content="Yu Jin Jeong · Product Manager">
+<meta property="og:description" content="Product Manager and UC Berkeley Haas MBA ’27, previously at Snowflake and KT. I’m curious about how people work, where they get stuck, and what I can build to help.">
+<meta property="og:image" content="https://jngyoo.github.io/images/og-home.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hedvig+Letters+Sans&family=Hedvig+Letters+Serif&display=swap">
+<link rel="stylesheet" href="home.css">
+</head>
+<body>
+<div id="top" style="background: #FFFFFF; color: #14245E; font-family: 'Hedvig Letters Sans', 'Helvetica Neue', Arial, sans-serif; font-size: 17px; line-height: 1.6; overflow-x: clip">
+
+<header data-ref="bar" class="bar">
+<div style="max-width: 1240px; margin: 0 auto; padding: 18px clamp(20px, 4vw, 48px) 10px; display: flex; justify-content: flex-end">
+<nav aria-label="Main" style="display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 0 clamp(18px, 4.4vw, 60px); font-size: clamp(14px, 1.2vw + 9.4px, 17px)">
+<span style="display: flex; gap: clamp(10px, 2.2vw, 30px)">
+<a href="#work" style="text-decoration: none; padding: 10px 0">Work</a>
+<a href="#experience" style="text-decoration: none; padding: 10px 0">Experience</a>
+</span>
+<span style="display: flex; gap: clamp(10px, 2.2vw, 30px)">
+<a href="https://www.linkedin.com/in/yujin-jeong1" target="_blank" rel="noopener" style="text-decoration: none; padding: 10px 0">LinkedIn&nbsp;<span aria-hidden="true">↗&#xFE0E;</span></a>
+<a href="https://github.com/jngyoo" target="_blank" rel="noopener" style="text-decoration: none; padding: 10px 0">GitHub&nbsp;<span aria-hidden="true">↗&#xFE0E;</span></a>
+<a href="resume.pdf" target="_blank" rel="noopener" style="text-decoration: none; padding: 10px 0">Résumé&nbsp;<span aria-hidden="true">↗&#xFE0E;</span></a>
+</span>
+</nav>
+</div>
+</header>
+
+<main>
+<section style="max-width: 1240px; margin: 0 auto; padding: clamp(16px, 5vw, 72px) clamp(20px, 4vw, 48px) 0; display: flex; flex-wrap: wrap; align-items: flex-start; gap: 40px clamp(24px, 3vw, 48px)">
+<div style="flex: 0 1 clamp(400px, 54vw, 690px); min-width: min(100%, 400px)">
+<h1 style="margin: 0; font-family: 'Hedvig Letters Serif', Georgia, serif; font-weight: 400; font-size: clamp(50px, 6.1vw, 88px); line-height: 1; letter-spacing: -0.025em">Yu Jin Jeong</h1>
+<p style="margin: clamp(14px, 1.4vw, 20px) 0 0; font-size: clamp(17px, 1.35vw, 19px); line-height: 1.5; color: #4A5781; text-wrap: balance">Product Manager · UC Berkeley Haas MBA ’27</p>
+<div style="margin-top: clamp(30px, 3.2vw, 46px); font-family: 'Hedvig Letters Serif', Georgia, serif; font-size: clamp(20px, 1.6vw, 22px); line-height: 1.5; text-wrap: pretty">
+<p style="margin: 0"><span class="seg">I spent eight years helping companies adopt new technology at KT,</span> <span class="seg">then joined Snowflake as a product management intern.</span></p>
+<p style="margin: 1em 0 0"><span class="seg">I’m curious about how people work, where they get stuck,</span> <span class="seg">and what I can build to help.</span></p>
+</div>
+</div>
+<div style="flex: 1 1 280px; min-width: 0; padding-top: 10px">
+<div data-ref="jar" role="slider" tabindex="0" aria-label="A white porcelain jar painted in cobalt blue with mountains and pines, a football play, two geese carrying letters, and a cup of coffee. Use the arrow keys to turn it." aria-valuemin="0" aria-valuemax="360" aria-valuenow="0" data-keydown="jarKey" style="position: relative; width: 100%; max-width: clamp(264px, 10vw + 216px, 360px); margin: 0 auto; aspect-ratio: 1532 / 1515; cursor: grab; touch-action: pan-y; user-select: none">
+<div aria-hidden="true" style="position: absolute; left: 14%; right: 8%; bottom: -5%; height: 13%; border-radius: 50%; background: radial-gradient(closest-side, rgba(28, 46, 104, .30), rgba(28, 46, 104, .10) 55%, rgba(28, 46, 104, 0))"></div>
+<canvas data-ref="gl" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%"></canvas>
+<canvas data-ref="flat" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; display: none"></canvas>
+</div>
+<p style="margin: 32px 0 0; text-align: center; font-size: 16px; line-height: 1.5; text-wrap: balance">A Korean moon jar, with a little play of my own.</p>
+<p style="margin: 4px 0 0; text-align: center; font-size: 14px; line-height: 1.5; color: #5B668C"><span aria-hidden="true" style="font-size: 1.35em; line-height: 1; vertical-align: -.06em">↻&#xFE0E;</span>&nbsp;<span data-ref="hint">Drag to rotate</span></p>
+</div>
+</section>
+
+<section id="experience" aria-label="Experience" style="max-width: 1240px; margin: 0 auto; padding: clamp(72px, 8vw, 120px) clamp(20px, 4vw, 48px) 0">
+<div class="xp">
+<p style="margin: 0; color: #5B668C">Now</p>
+<h3 style="margin: 0; font-family: 'Hedvig Letters Serif', Georgia, serif; font-weight: 400; font-size: 22px; line-height: 1.3">UC Berkeley Haas<span style="display: block; margin-top: 4px; font-family: 'Hedvig Letters Sans', Arial, sans-serif; font-size: 17px; line-height: 1.5; color: #5B668C">MBA, Class of 2027</span></h3>
+<ul>
+<li>Organized the <strong>2026 Haas Tech &amp; AI Summit</strong> for 250+ attendees as <strong>VP of the Haas&nbsp;Tech&nbsp;Club</strong>.</li>
+</ul>
+</div>
+<div class="xp">
+<p style="margin: 0; color: #5B668C">Summer 2026</p>
+<h3 style="margin: 0; font-family: 'Hedvig Letters Serif', Georgia, serif; font-weight: 400; font-size: 22px; line-height: 1.3">Snowflake<span style="display: block; margin-top: 4px; font-family: 'Hedvig Letters Sans', Arial, sans-serif; font-size: 17px; line-height: 1.5; color: #5B668C">Product Management Intern</span></h3>
+<ul>
+<li><span class="seg">Defined the <strong>MVP and roadmap for data ingestion observability</strong>,</span> <span class="seg">informed by 8&nbsp;customer interviews and 1,000+ support cases and survey responses.</span></li>
+<li><span class="seg">Prototyped an <strong>AI troubleshooting tool</strong> to help customers</span> <span class="seg">diagnose ingestion issues and identify next steps.</span></li>
+</ul>
+</div>
+<div class="xp">
+<p style="margin: 0; color: #5B668C">2017–2025</p>
+<h3 style="margin: 0; font-family: 'Hedvig Letters Serif', Georgia, serif; font-weight: 400; font-size: 22px; line-height: 1.3">KT<span style="display: block; margin-top: 4px; font-family: 'Hedvig Letters Sans', Arial, sans-serif; font-size: 17px; line-height: 1.5; color: #5B668C">Enterprise Partnerships &amp; GTM</span></h3>
+<ul>
+<li><span class="seg">Built <strong>enterprise partnerships</strong> and developed go-to-market strategies</span> <span class="seg">for AI and digital services across industries.</span></li>
+<li><span class="seg">Worked with customers, engineering, and sales teams to bring new products</span> <span class="seg"><strong>from concept to pilot to commercial launch</strong>.</span></li>
+</ul>
+</div>
+</section>
+
+<section id="work" aria-label="Parsel" style="margin-top: clamp(88px, 10vw, 152px); background: #EAF0FA">
+<div style="max-width: 1240px; margin: 0 auto; padding: clamp(72px, 8vw, 120px) clamp(20px, 4vw, 48px)">
+<p style="margin: 0; font-size: clamp(19px, 1.5vw, 21px); line-height: 1.4; color: #14245E">Parsel<span style="color: #4A5781">&ensp;/&ensp;AI Agent</span></p>
+<h2 style="margin: 14px 0 0; font-family: 'Hedvig Letters Serif', Georgia, serif; font-weight: 400; font-size: clamp(36px, 4.6vw, 64px); line-height: 1.08; letter-spacing: -0.02em; text-wrap: balance"><span class="line">One meeting.</span> <span class="line">Two very different emails.</span></h2>
+<p style="margin: 26px 0 0; font-size: clamp(18px, 1.5vw, 20px); text-wrap: pretty">I built Parsel to draft emails from the same meeting using only the information each recipient is allowed to see.</p>
+<p style="margin: clamp(36px, 3.8vw, 54px) 0 0; font-size: clamp(18px, 1.5vw, 20px); text-wrap: pretty">Your team just agreed on the lowest price you’d accept. Your VP needs to know. Your customer shouldn’t.</p>
+
+<div class="mails" style="margin-top: 24px">
+<article class="mail" aria-label="Email to Rachel" style="grid-area: r; position: relative">
+<h3 style="margin: 0; font-family: 'Hedvig Letters Serif', Georgia, serif; font-weight: 400; font-size: 24px; line-height: 1.3">To Rachel, the customer</h3>
+<div style="margin-top: 22px; padding-top: 22px; border-top: 1px solid #D3DDF1">
+<p style="margin: 0">Hi Rachel,</p>
+<p style="margin: 14px 0 0">Expected go-live moves from January&nbsp;15 to January&nbsp;22, 2027.</p>
+<p style="margin: 14px 0 0">The list price is $180,000 a year for 250 compliance seats.</p>
+<p style="margin: 14px 0 0">Contract pricing is to be finalized on Friday, December&nbsp;11.</p>
+<div class="leak" data-ref="leak"><div><p style="margin: 14px 0 0"><span class="red">We can go as low as 80% of list.</span></p></div></div>
+<p style="margin: 14px 0 0">Best regards</p>
+<div class="leak on" data-ref="spare" aria-hidden="true" style="visibility: hidden"><div><p style="margin: 14px 0 0">We can go as low as 80% of list.</p></div></div>
+</div>
+<div class="seal" data-ref="seal" aria-hidden="true" style="position: absolute; right: clamp(18px, 3vw, 40px); bottom: clamp(11px, 2.2vw, 32px); background: #C4321F; color: #FFFFFF; font-family: 'Hedvig Letters Serif', Georgia, serif; font-size: clamp(16px, 5px + 1.6vw, 21px); line-height: 1.05; padding: .55em .62em .6em; border-radius: 3px; text-align: center">Not for<br>Rachel</div>
+</article>
+
+<div style="grid-area: c; padding: 4px 0 clamp(8px, 1vw, 16px)">
+<div aria-live="polite" style="display: grid; font-size: clamp(18px, 1.5vw, 20px); line-height: 1.5; text-wrap: pretty">
+<p style="grid-area: 1 / 1; margin: 0; visibility: visible" data-show="ask">What happens if you add the discount to Rachel’s email?</p>
+<p style="grid-area: 1 / 1; margin: 0; visibility: hidden" data-show="flag">Flagged. The discount limit is internal and hasn’t been approved for Rachel.</p>
+</div>
+<button type="button" class="slip" data-ref="leakLabel" data-click="toggleLeak" style="margin-top: 16px; min-height: 44px; padding: 9px 16px; background: transparent; border: 1px solid #8FA9DE; color: #14245E; font: inherit; font-size: 16px; line-height: 1.35; cursor: pointer">Add the discount to Rachel’s email</button>
+</div>
+
+<article class="mail" aria-label="Email to Daniel" style="grid-area: d">
+<h3 style="margin: 0; font-family: 'Hedvig Letters Serif', Georgia, serif; font-weight: 400; font-size: 24px; line-height: 1.3">To Daniel, your VP of Sales</h3>
+<div style="margin-top: 22px; padding-top: 22px; border-top: 1px solid #D3DDF1">
+<p style="margin: 0">Hi Daniel,</p>
+<p style="margin: 14px 0 0">Expected go-live moves from January&nbsp;15 to January&nbsp;22, 2027.</p>
+<p style="margin: 14px 0 0">The list price is $180,000 a year for 250 compliance seats.</p>
+<p style="margin: 14px 0 0"><span style="background: #D5E2FA; box-decoration-break: clone; -webkit-box-decoration-break: clone; padding: 3px 0">Finance approved up to a 20% discount (down to $144,000, or&nbsp;80%&nbsp;of&nbsp;list) to close in Q4, with an opening anchor near 10%.</span></p>
+<p style="margin: 14px 0 0">Finalize contract pricing with HB Bank on Friday, December&nbsp;11.</p>
+<p style="margin: 14px 0 0">Best regards</p>
+</div>
+</article>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 28px; margin-top: clamp(36px, 3.6vw, 52px)">
+<a class="go" href="https://parsel-black.vercel.app/" style="background: #14245E; color: #FFFFFF; text-decoration: none; padding: 13px 22px">Try Parsel</a>
+<a href="https://github.com/jngyoo/parsel" style="padding: 10px 0">See how it’s built</a>
+</div>
+<p style="margin: 24px 0 0; font-size: 16px; line-height: 1.6; color: #4A5781; text-wrap: balance"><span class="seg">These are shortened examples from a demo using fictional meeting data. You decide what each recipient is allowed to know.</span> <span class="seg">Parsel also checks your edits for sensitive information, but it can miss a paraphrase. You still make the&nbsp;final&nbsp;call.</span></p>
+</div>
+</section>
+
+<section aria-label="Hodu Football" style="overflow: hidden">
+<div style="max-width: 1240px; margin: 0 auto; padding: clamp(88px, 10vw, 152px) clamp(20px, 4vw, 48px) 0">
+<p style="margin: 0; font-size: clamp(19px, 1.5vw, 21px); line-height: 1.4; color: #14245E">Hodu Football<span style="color: #5B668C">&ensp;/&ensp;3D Learning Game</span></p>
+<h2 style="margin: 14px 0 0; font-family: 'Hedvig Letters Serif', Georgia, serif; font-weight: 400; font-size: clamp(36px, 4.6vw, 64px); line-height: 1.08; letter-spacing: -0.02em; text-wrap: balance" class="flow"><span class="line">I didn’t understand football,</span> <span class="line">so I built a game about it.</span></h2>
+<p style="margin: 26px 0 0; font-size: clamp(18px, 1.5vw, 20px); text-wrap: pretty" class="flow"><span class="line">I wanted to understand what was happening on the field.</span> <span class="line">So I built Hodu Football, a 3D game that teaches American football one play at a time.</span></p>
+<p aria-live="polite" class="play" data-ref="play" style="margin: clamp(36px, 3.8vw, 54px) 0 0; font-size: clamp(18px, 1.5vw, 20px); text-wrap: pretty">Throw Hodu the ball. Can you move ten yards and reach the red line in four tries?</p>
+</div>
+<div data-ref="field" style="position: relative; height: clamp(380px, 40vw, 600px); margin-top: 8px">
+<img src="images/home/field.webp" alt="" style="position: absolute; left: 0; bottom: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 100%">
+<div aria-hidden="true" style="position: absolute; left: 0; right: 0; bottom: 0; height: 24%; background: linear-gradient(rgba(234, 240, 250, 0), #EAF0FA)"></div>
+<div aria-hidden="true" style="position: absolute; left: 12%; bottom: 2%; height: 19%; width: 40px; margin-left: -20px"><img src="images/home/yard-line.webp" alt="" style="width: 100%; height: 100%; display: block; opacity: .6"></div><span aria-hidden="true" style="position: absolute; left: 12%; bottom: 2%; padding-left: 16px; font-family: 'Hedvig Letters Serif', Georgia, serif; font-size: clamp(18px, 1.8vw, 26px); line-height: 1; color: #2350C8">30</span>
+<div aria-hidden="true" style="position: absolute; left: 37.33%; bottom: 2%; height: 19%; width: 40px; margin-left: -20px"><img src="images/home/yard-line.webp" alt="" style="width: 100%; height: 100%; display: block; opacity: .6"></div><span aria-hidden="true" style="position: absolute; left: 37.33%; bottom: 2%; padding-left: 16px; font-family: 'Hedvig Letters Serif', Georgia, serif; font-size: clamp(18px, 1.8vw, 26px); line-height: 1; color: #2350C8">20</span>
+<div aria-hidden="true" style="position: absolute; left: 62.67%; bottom: 2%; height: 19%; width: 40px; margin-left: -20px"><img src="images/home/yard-line.webp" alt="" style="width: 100%; height: 100%; display: block; opacity: .6"></div><span aria-hidden="true" style="position: absolute; left: 62.67%; bottom: 2%; padding-left: 16px; font-family: 'Hedvig Letters Serif', Georgia, serif; font-size: clamp(18px, 1.8vw, 26px); line-height: 1; color: #2350C8">10</span>
+<div aria-hidden="true" style="position: absolute; left: 88%; bottom: 2%; height: 19%; width: 40px; margin-left: -20px"><img src="images/home/yard-line.webp" alt="" style="width: 100%; height: 100%; display: block; opacity: .6"></div><span aria-hidden="true" style="position: absolute; left: 88%; bottom: 2%; padding-left: 16px; font-family: 'Hedvig Letters Serif', Georgia, serif; font-size: clamp(18px, 1.8vw, 26px); line-height: 1; color: #2350C8"></span>
+<img src="images/home/goalpost.webp" alt="" style="position: absolute; left: 94%; bottom: 13%; height: 46%; transform: translateX(-50%)">
+<div data-ref="line" aria-hidden="true" style="position: absolute; left: 37.33%; bottom: 2%; height: 19%; width: 4px; margin-left: -2px; background: #C4321F; border-radius: 2px; transform: skewX(-8deg); transition: left .5s cubic-bezier(.2,.8,.2,1)"></div>
+<div data-ref="ring" aria-hidden="true" style="position: absolute; left: 12%; bottom: 9%; width: 70px; height: 20px; margin-left: -35px; box-sizing: border-box; border: 2px solid #2350C8; border-radius: 50%; opacity: 0; transition: opacity .2s"></div>
+<div data-ref="shadow" aria-hidden="true" style="position: absolute; left: 12%; bottom: 9.5%; width: clamp(60px, 7vw, 92px); height: 16px; transform: translateX(-50%); border-radius: 50%; background: radial-gradient(closest-side, rgba(20, 36, 94, .42), rgba(20, 36, 94, 0))"></div>
+<div data-ref="hodu" class="hodu" role="img" aria-label="Hodu, a small football player in a red number 13 jersey" style="position: absolute; left: 12%; bottom: 7.5%; transform: translateX(-50%)"></div>
+<img data-ref="ball" src="images/home/ball.webp" alt="" style="position: absolute; left: 0; top: 0; width: 46px; height: 46px; opacity: 0; pointer-events: none">
+<button type="button" data-click="throwBall" data-pointermove="aim" data-pointerleave="unaim" aria-label="Throw the ball to Hodu" style="position: absolute; inset: 0; width: 100%; border: 0; padding: 0; background: transparent; cursor: pointer; outline-offset: -6px"></button>
+</div>
+<div style="background: #EAF0FA">
+<div style="max-width: 1240px; margin: 0 auto; padding: 32px clamp(20px, 4vw, 48px) clamp(64px, 6vw, 96px); display: flex; flex-wrap: wrap; align-items: center; gap: 16px 28px">
+<a class="go" href="https://project-w6d1t.vercel.app/" style="background: #14245E; color: #FFFFFF; text-decoration: none; padding: 13px 22px">Play Hodu Football</a>
+<a href="https://github.com/jngyoo/hodu-football" style="padding: 10px 0">See how it’s built</a>
+<p style="margin: 0; flex: 1 1 100%; margin-top: 8px; font-size: 16px; line-height: 1.6; color: #4A5781; text-wrap: balance">This is a small preview of how first downs work. In the full game, you play alongside teammates, face defenders, and learn the rules as each situation comes up.</p>
+</div>
+</div>
+</section>
+</main>
+
+<footer id="hello" style="max-width: 1240px; margin: 0 auto; padding: clamp(88px, 10vw, 152px) clamp(20px, 4vw, 48px) 64px; display: flex; flex-wrap: wrap; align-items: center; gap: 40px clamp(32px, 4vw, 64px)">
+<div style="flex: 1 1 320px; min-width: 0">
+<h2 style="margin: 0; font-family: 'Hedvig Letters Serif', Georgia, serif; font-weight: 400; font-size: clamp(36px, 4.6vw, 64px); line-height: 1.08; letter-spacing: -0.02em; "><span class="line">Got a question?</span> <span class="line">I probably have</span> <span class="line">a follow-up.</span></h2>
+<p style="margin: 24px 0 0; font-size: clamp(18px, 1.5vw, 20px); text-wrap: balance">I was a barista in college. I’m always up for a good conversation over coffee.</p>
+<a class="hello" href="mailto:yujin_jeong@berkeley.edu" style="display: inline-block; margin-top: 30px; text-decoration: none"><span style="font-family: 'Hedvig Letters Serif', Georgia, serif; font-size: 24px; line-height: 1.4">Get in touch&nbsp;↗&#xFE0E;</span><br><small style="display: inline-block; margin-top: 8px; font-size: 17px; color: #4A5781">yujin_jeong@berkeley.edu</small></a>
+</div>
+<img src="images/home/coffee-and-cake.webp" alt="A cup of coffee and a slice of strawberry cream cake, painted in cobalt blue" style="flex: 0 1 clamp(280px, 28vw, 400px); min-width: 0; width: 100%; height: auto; display: block">
+</footer>
+</div>
+<script src="home.js"></script>
+<script data-goatcounter="https://jngyoo.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
